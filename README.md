@@ -11,10 +11,15 @@ My personal AI agent config: reusable skills plus global instructions, kept in o
 ./sync.sh
 ```
 
-This installs everything into `~/.claude` (Claude Code) via symlinks:
+This installs everything via symlinks into Claude Code and Codex:
 
-- `global/CLAUDE.md` is linked to `~/.claude/CLAUDE.md`. An existing real file is backed up once to `CLAUDE.md.bak`.
-- Each `skills/<name>` is linked to `~/.claude/skills/<name>`.
+| Source | Claude Code | Codex |
+|---|---|---|
+| `global/` instructions | `~/.claude/CLAUDE.md` | `~/.codex/AGENTS.md` |
+| `skills/<name>` | `~/.claude/skills/<name>` | `~/.agents/skills/<name>` |
+
+- An existing real instructions file is backed up once to `<file>.bak`.
 - Links to skills removed from the repo are pruned.
+- Skills are written to work in both. User-invoked-only skills set `disable-model-invocation: true` (Claude Code) and ship an `agents/openai.yaml` (Codex).
 
-Because these are symlinks, edits in the repo take effect immediately. Re-run `./sync.sh` only after adding or removing a skill. It is idempotent, and it never touches `~/.claude/skills/synced`. Set `CLAUDE_HOME` to target a different directory.
+Because these are symlinks, edits in the repo take effect immediately. Re-run `./sync.sh` only after adding or removing a skill. It is idempotent, and it never touches `~/.claude/skills/synced`. Set `CLAUDE_HOME`, `CODEX_HOME` or `AGENTS_HOME` to target different directories.

@@ -54,7 +54,7 @@ Commit it only when the work is ambitious enough that a reviewer needs the trail
 
 ## Audit the log against the transcript
 
-At the end of the run, before handing back, check the log told the truth. Read this run's transcript at `~/.claude/projects/<project-dir>/<session-id>.jsonl`, where `<project-dir>` is the working directory path with `/` replaced by `-`. Don't glob across `~/.claude/projects/*/`. That reads unrelated private chats. Walk this run's rows against what actually happened. Each stretch of them begins at one of this run's `start` rows, or at the first row if this run created the log, and ends at the next `start` row of another run:
+At the end of the run, before handing back, check the log told the truth. Read this run's transcript. Claude Code: `~/.claude/projects/<project-dir>/<session-id>.jsonl`, where `<project-dir>` is the working directory path with `/` replaced by `-`. Codex: the rollout file under `~/.codex/sessions/YYYY/MM/DD/` for this session. Don't glob across other projects' or sessions' transcripts. That reads unrelated private chats. Walk this run's rows against what actually happened. Each stretch of them begins at one of this run's `start` rows, or at the first row if this run created the log, and ends at the next `start` row of another run:
 
 - Check that every row maps to a real decision or action.
 - Check that each row's evidence resolves and shows what the row claims.
@@ -64,7 +64,7 @@ The audit never edits or removes a row, even an invented one. When a row records
 
 ## Cross-model review of the trail
 
-Before handing back, spawn a subagent with a fresh context, on a different Claude model than the one that did the work when one is available. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. The subagent does not redo the work. It scans for what is suboptimal or risky. Match the subagent's model and effort to the job: higher for large or risky work, lower for small runs.
+Before handing back, spawn a subagent with a fresh context, on a different model than the one that did the work when one is available. Self-review is not a substitute. The subagent reads the audit trail and the run's transcript, then flags what the user should pay attention to. The subagent does not redo the work. It scans for what is suboptimal or risky. Match the subagent's model and effort to the job: higher for large or risky work, lower for small runs.
 
 - Decisions logged with weak or absent evidence.
 - Verification steps skipped or claimed without proof in the transcript.

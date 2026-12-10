@@ -26,7 +26,7 @@ Done when `grilling` reports shared understanding and the user confirms. Write t
 Never ask the user anything and never stop to wait. Every question you would ask becomes a decision you make.
 
 - **Decide**: when something is ambiguous, research online, then pick the option closest to the brief's defaults. Prefer the reversible and conservative one.
-- **Log**: record each non-trivial decision with the format in `~/.claude/skills/show-me-your-work/SKILL.md`, at `.full-send/decisions.tsv`.
+- **Log**: record each non-trivial decision with the format in the `show-me-your-work` skill, at `.full-send/decisions.tsv`.
 - **Checkpoint**: commit after each unit of work. After a context reset, re-read the brief and the log's last rows, then continue.
 - **Guardrails**: act only inside the brief's boundaries and authority. When the best path needs an action outside them, take the safe alternative or skip that part, and log it.
 - **Blocked**: route around it. Work on everything else, return later, and try a different approach. Repeating one failed approach more than twice means change the approach.
