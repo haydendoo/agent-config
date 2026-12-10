@@ -8,7 +8,7 @@ disable-model-invocation: true
 
 Review only. Change no code, config, or docs. The single file you write is the report. Done when `git status` shows nothing new except the report.
 
-Run the black box review first, before opening any code, so code knowledge cannot leak into it. A fresh-context subagent keeps the slate cleanest.
+Run the black box review first, before opening any code, so code knowledge cannot leak into it. A fresh-context subagent has no code knowledge to leak.
 
 ## 1. Black box review: are the docs accurate?
 
@@ -83,6 +83,6 @@ Fix issues in the order listed. Make the smallest change that resolves each one 
 <paths not reviewed, with why>
 ````
 
-Order issues by severity, then by lowest cost first. Keep each issue to a few lines. Skip trivia, and state facts plainly.
+Order issues by severity, then by lowest cost first. Keep each issue to a few lines. Skip trivia.
 
 Done when the summary table lists every issue and each issue has all its fields. Tell the user the report path and the count by severity.

@@ -10,7 +10,7 @@ mkdir -p "$dest/skills"
 src="$repo/global/CLAUDE.md"
 if [[ -e "$dest/CLAUDE.md" && ! -L "$dest/CLAUDE.md" ]]; then
   mv "$dest/CLAUDE.md" "$dest/CLAUDE.md.bak"
-  echo "backed up existing CLAUDE.md -> CLAUDE.md.bak"
+  echo "backed up existing CLAUDE.md to CLAUDE.md.bak"
 fi
 ln -sfn "$src" "$dest/CLAUDE.md"
 echo "linked CLAUDE.md"

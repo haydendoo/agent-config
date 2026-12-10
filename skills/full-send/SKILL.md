@@ -36,4 +36,4 @@ Done when every done criterion passes. The one other ending: what remains needs 
 
 ## Final report
 
-Lead with the result: what was built, and the evidence for each done criterion. Then list decisions that deserve a second look, anything skipped or blocked and exactly what the user must do to unblock it.
+Lead with the result: what was built, and the evidence for each done criterion. Then list decisions that deserve a second look, and anything skipped or blocked with exactly what the user must do to unblock it.
