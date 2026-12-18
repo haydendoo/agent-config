@@ -7,3 +7,4 @@
 - Research online before answering anything non-trivial that you don't immediately know well.
 - Keep changes minimal. No fancy extras; write more code only when it is truly beneficial.
 - Follow the existing project structure and conventions. Never restructure unless the user asks.
+- Ask the user for clarification before big changes or when the intent is unclear. Verify facts by reading or searching; when that fails, ask.
