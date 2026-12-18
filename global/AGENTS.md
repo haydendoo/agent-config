@@ -8,3 +8,4 @@
 - Keep changes minimal. No fancy extras; write more code only when it is truly beneficial.
 - Follow the existing project structure and conventions. Never restructure unless the user asks.
 - Ask the user for clarification before big changes or when the intent is unclear. Verify facts by reading or searching; when that fails, ask.
+- `GLOSSARY.md` defines the project's domain terms. `docs/adr/` records hard-to-reverse, surprising decisions that were real trade-offs. Update them in the same change whenever a term is settled or such a decision is made (use `domain-modeling`).
