@@ -12,6 +12,7 @@
 - Use the `unslop` skill whenever you write or edit documentation, Markdown files or other prose.
 - Read every value that can differ between environments (domains, URLs, ports, credentials, feature flags) from config such as environment variables. Switching environment or domain must need no code change.
 - Use `docs-layout` when creating or moving a doc, saving a plan, research or handoff, or changing behaviour that a spec in `docs/specs/` describes.
+- Recommended for every project, though not required: a linter, a formatter, tests (unit, integration, end-to-end) and GitHub Actions CI. CI checks formatting, lints, tests, and builds and starts the project the way it really runs (for example `pnpm build`, `cmake --build`, `uv run`, `docker compose up --build`).
 
 ## Comments
 
