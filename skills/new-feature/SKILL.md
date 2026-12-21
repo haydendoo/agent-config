@@ -20,7 +20,9 @@ Search online for how others solve this. Prefer, in order: a library already in 
 
 For each of 2-3 candidates, record: name, link, maintenance (last release, activity), license, fit, and what it costs to adopt. Pick one and say why.
 
-Done when every candidate has a source link and one is recommended.
+Save the findings as a research note, per `docs-layout`.
+
+Done when every candidate has a source link, one is recommended and the note is saved.
 
 ## 3. Grill
 
@@ -30,7 +32,7 @@ Done when `grilling` reports shared understanding and the user confirms.
 
 ## 4. Write the plan
 
-Write `docs/features/<slug>.md`, or follow the project's existing docs layout if it has one. Keep it to a page:
+Write the plan where `docs-layout` puts plans. Keep it to a page:
 
 - **Goal**: the final state, in the user's terms.
 - **Approach**: chosen library or method, with links.

@@ -11,6 +11,7 @@
 - `GLOSSARY.md` defines the project's domain terms. `docs/adr/` records hard-to-reverse, surprising decisions that were real trade-offs. Update them in the same change whenever a term is settled or such a decision is made (use `domain-modeling`).
 - Use the `unslop` skill whenever you write or edit documentation, Markdown files or other prose.
 - Read every value that can differ between environments (domains, URLs, ports, credentials, feature flags) from config such as environment variables. Switching environment or domain must need no code change.
+- Use `docs-layout` when creating or moving a doc, saving a plan, research or handoff, or changing behaviour that a spec in `docs/specs/` describes.
 
 ## Comments
 
