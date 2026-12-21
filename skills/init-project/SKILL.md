@@ -18,8 +18,6 @@ Done when you can state, from files you read, the project's purpose, its structu
 
 - `AGENTS.md` is the source. Cache only what the agent can't find by looking: unwritten conventions, the reason behind a choice, gotchas. Leave commands and structure that config files or the directory layout already state to the environment.
 - `CLAUDE.md` holds the single line `@AGENTS.md`.
-- Put any docs you write where `docs-layout` says.
-- If either file exists, show the user the proposed edit and wait for approval; never overwrite.
-- Seed `GLOSSARY.md` and `docs/adr/` if missing, per `domain-modeling`'s formats. `GLOSSARY.md` gets only the project name, a one-line description from step 1, and an empty `## Language` section. `docs/adr/` gets an empty `.gitkeep`. No invented terms or decisions.
+- Load `docs-layout`. When the repo has real code to describe, write `docs/getting-started.md` and `docs/architecture.md`. Leave existing docs where they are.
 
-Done when the seed files exist, `AGENTS.md` is short, every line is something the agent could not learn from the repo alone, and the user has approved it.
+Done when `AGENTS.md` and `CLAUDE.md` exist, any docs you wrote match the code, `AGENTS.md` is short, every line is something the agent could not learn from the repo alone, and the user has approved it.
